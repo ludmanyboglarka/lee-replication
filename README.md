@@ -37,18 +37,3 @@ rdmc-fit
 ├── benches/              # criterion
 └── tests/                # e.g. checks, tests of parameters
 ```
-
-
-### Pipeline: 
-```
-data/raw/FlankerSOA-repl.xlsx
-        │  r/01_preprocess.R
-        ▼
-data/flanker_cse_observed.csv      (bin edges + observed frequencies per condition)
-        │  cargo run --release -- fit ...
-        ▼
-results/                           (fitted parameters, deviance, predicted quantiles)
-        │  r/03_plots.R, r/04_model_comparison.R
-        ▼
-figures + chi-square difference tests
-```
