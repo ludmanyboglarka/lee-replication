@@ -1,8 +1,8 @@
 ## Flanker
 - exactly the same results on the ANOVA analysis on the Flanker task 
-- a mean error rates reszt meg kellene ertenem (fdata, gdata??) 
+- mean error rates
+- fdata, gdata (used: rmdc fitting procedure) 
 
 ## Stroop 
-- exactly the same results on the ANOVA analysis on the Stroop task also
-- itt is: post-hoc analysist es a mean error rates reszt megerteni!!! 
-
+- exactly the same results on the ANOVA analysis on the Stroop task
+- post-hoc analysis, mean error rates
